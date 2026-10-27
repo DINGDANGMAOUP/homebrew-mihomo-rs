@@ -1,26 +1,26 @@
 class MihomoRs < Formula
   desc "Rust SDK and CLI tool for mihomo proxy management"
   homepage "https://github.com/DINGDANGMAOUP/mihomo-rs"
-  version "2.2.0"
+  version "2.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.0/mihomo-rs-darwin-arm64.tar.gz"
-      sha256 "d7e63a1dba8c2493358978951cafdbbd4531baf190ef346e5e5b5cf807ab80a0"
+      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.1/mihomo-rs-darwin-arm64.tar.gz"
+      sha256 "152808f882062dbff54795b98e9fd87191cef286b464ad11b2069e2f73761cf6"
     else
-      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.0/mihomo-rs-darwin-amd64.tar.gz"
-      sha256 "320566cec16d551e7c5b017b06d3dd2a95b174f14e01df254343edfd74207ed4"
+      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.1/mihomo-rs-darwin-amd64.tar.gz"
+      sha256 "71eb6c4f651fb86e7021000d2f465a3056693875fdc0075a6d71aec69877835c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.0/mihomo-rs-linux-arm64.tar.gz"
-      sha256 "2989923acd094ef7ed3e25b6ea5316c553d311270fa1388a8dd2a909f393bf5a"
+      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.1/mihomo-rs-linux-arm64.tar.gz"
+      sha256 "2eab9df5c5227cb66720aad24b1bebbd32eb641dd2a2f05d72eb05f6c3923b3d"
     else
-      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.0/mihomo-rs-linux-amd64.tar.gz"
-      sha256 "2878fe043148a0790175c2ceb64af1d69fbcfb63c1ec998f83e17c5575f98af0"
+      url "https://github.com/DINGDANGMAOUP/mihomo-rs/releases/download/v2.2.1/mihomo-rs-linux-amd64.tar.gz"
+      sha256 "c662f9d603799184c0850ed8010741825ef1bf1c97f7d8131ce05729811968e4"
     end
   end
 
